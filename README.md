@@ -30,10 +30,6 @@ The main goal is to understand how modern cryptographic concepts can be implemen
 
 ---
 
-### 🔒 Protect your files. Understand the technology. Learn by building.
-
----
-
 ## ✨ Features
 
 Cryptora provides a collection of features designed to make file and folder encryption simple and accessible.
@@ -171,12 +167,6 @@ This approach helps with:
 - Easier maintenance.
 - Reusability of core services.
 - Understanding service-based application architecture.
-
----
-
-### 💡 Development Philosophy
-
-Cryptora was designed as a practical learning experience, focusing on clean code organization, modern cryptographic APIs and desktop application development.
 
 ---
 
@@ -330,6 +320,4 @@ Potential improvements for future versions:
 
 Cryptora is licensed under the [MIT License](LICENSE).
 
-You are free to use, modify and distribute this software under the terms of the license.
-
-See the [LICENSE](LICENSE) file for the full license text.
+---
