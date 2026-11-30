@@ -424,3 +424,17 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Additional build files
+*.exe
+*.dll
+*.pdb
+
+# Operating system
+.DS_Store
+Thumbs.db
