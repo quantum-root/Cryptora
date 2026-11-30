@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cryptora", "Cryptora\Cryptora.csproj", "{817608B8-B27C-4C87-96A6-D8CAC6DE193C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{817608B8-B27C-4C87-96A6-D8CAC6DE193C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{817608B8-B27C-4C87-96A6-D8CAC6DE193C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{817608B8-B27C-4C87-96A6-D8CAC6DE193C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{817608B8-B27C-4C87-96A6-D8CAC6DE193C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0227F71A-89EF-44DB-A965-1E82A58105D0}
+	EndGlobalSection
+EndGlobal
